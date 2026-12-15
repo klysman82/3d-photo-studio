@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application rules
+- Keep the initial creation experience in `src/routes/index.tsx`; it is a presentation-only area, with no upload, editing or generation calls.
+- Define the studio visual tokens and responsive styles in `src/styles.css` so the creation interface shares a consistent design system.
